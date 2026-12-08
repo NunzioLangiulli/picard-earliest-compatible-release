@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+- Show the author as NunzioLangiulli, the GitHub account name, in the manifest, license, README and options page.
+- Add homepage and issue-tracker links to the manifest; remove the completed manual publication guide.
+- Release selection behavior is unchanged from 0.1.2.
+
 ## 0.1.2
 
 - Prepare public installation, compatibility, contribution and publication documentation. No runtime selection rules changed.
