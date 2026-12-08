@@ -13,7 +13,7 @@ class Settings(OptionsPage):
     def __init__(self, parent=None):
         super().__init__(parent=parent)
         layout = QVBoxLayout(self)
-        layout.addWidget(QLabel('Earliest Compatible Release 0.1.3 | Author: NunzioLangiulli'))
+        layout.addWidget(QLabel('Earliest Compatible Release 0.1.4 | Author: Nunzio Langiulli'))
         self.controls = {}
         for key, text in [('automatic', 'Prefer the earliest compatible release on the first Lookup'),
                           ('same_format', 'Require the same medium format on each disc'),

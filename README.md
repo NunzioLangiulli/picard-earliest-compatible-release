@@ -2,18 +2,18 @@
 
 Automatically prefer the oldest publication year among compatible official editions of a matched album in MusicBrainz Picard. No manual plugin action is required after Lookup.
 
-**Version:** 0.1.3 · **Author:** NunzioLangiulli · **License:** MIT
+**Version:** 0.1.4 · **Author:** Nunzio Langiulli · **License:** MIT
 
 Targets **Picard 3.0.2**. Automated tests use actual Picard components with simulated albums and network callbacks. Verify an album in the installed application before saving a library.
 
 ## Installation and use
 
-For installation from GitHub, open **Options → Plugins → Install Plugin**, choose repository URL installation and enter `https://github.com/NunzioLangiulli/picard-earliest-compatible-release`. Select **v0.1.3**, enable the plugin and restart Picard. Installing from `main` may show the branch name as the version.
+For installation from GitHub, open **Options → Plugins → Install Plugin**, choose repository URL installation and enter `https://github.com/NunzioLangiulli/picard-earliest-compatible-release`. Select **v0.1.4**, enable the plugin and restart Picard. Installing from `main` may show the branch name as the version.
 
 ### Local installation
 
 1. Open **Options → Plugins → Install Plugin → Local repository**.
-2. Select this repository folder, including its `.git` directory, and choose **v0.1.3**.
+2. Select this repository folder, including its `.git` directory, and choose **v0.1.4**.
 3. Enable the plugin and restart Picard.
 4. Run Lookup and let Picard match all files to the album. Refresh an album loaded before plugin activation.
 5. Wait for the automatic check and any resulting release reload. Review the selected edition and save normally.
@@ -88,6 +88,6 @@ Read-only live MusicBrainz requests verified the release-list and release-detail
 
 Include Picard/plugin versions, current and expected release links, disc/track counts, options and the relevant log excerpt. Remove private paths and do not upload audio files.
 
-[MIT License](LICENSE) · [Changelog](CHANGELOG.md). Independent community plugin by NunzioLangiulli.
+[MIT License](LICENSE) · [Changelog](CHANGELOG.md). Independent community plugin by Nunzio Langiulli.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for reports and development.
